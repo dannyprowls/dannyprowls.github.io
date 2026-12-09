@@ -1,1 +1,188 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Inicio · Proyectos de grabación</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
 
+    body {
+      margin: 0;
+      font-family: system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+      background: #f0f4f9;
+      color: #1f2937;
+    }
+
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 16px 16px 40px;
+    }
+
+    .nav {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
+    }
+
+    .nav a {
+      flex: 1;
+      min-width: 110px;
+      text-align: center;
+      background: #f6f8fb;
+      color: #374151;
+      text-decoration: none;
+      padding: 12px 8px;
+      border-radius: 10px;
+      box-shadow: 0 1px 4px rgba(0,0,0,.1);
+      font-size: .95rem;
+    }
+
+    .nav a:hover {
+      background: #fff;
+    }
+
+    h1 {
+      color: #457b8c;
+      font-size: 2.2rem;
+      margin: 8px 4px 18px;
+    }
+
+    h1 i {
+      font-size: 1.4rem;
+      color: #374151;
+    }
+
+    .note {
+      background: #fffbe0;
+      border: 1.5px solid #f0d34a;
+      color: #7a5e10;
+      border-radius: 12px;
+      padding: 16px;
+      text-align: center;
+      margin-bottom: 14px;
+    }
+
+    .panel {
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 4px 16px rgba(0,0,0,.08);
+      padding: 26px;
+      margin-bottom: 22px;
+    }
+
+    .step {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 0 0 18px;
+      font-size: 1.35rem;
+    }
+
+    .step span {
+      flex: none;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: #457b8c;
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-size: 1.1rem;
+    }
+
+    .grid {
+      display: grid;
+      gap: 12px;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 18px;
+      border-radius: 16px;
+      text-decoration: none;
+      color: #1f2937;
+      border: 1px solid #e5e7eb;
+      border-left: 6px solid var(--c);
+      background: #fff;
+      transition: transform .12s,box-shadow .12s;
+    }
+
+    .btn:hover,.btn:focus {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(0,0,0,.12);
+      outline: none;
+    }
+
+    .btn b {
+      display: block;
+      font-size: 1.1rem;
+      color: #1f2433;
+    }
+
+    .btn small {
+      display: block;
+    }
+
+    .ico {
+      flex: none;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      background: var(--c);
+      color: #fff;
+      font-weight: 700;
+      font-size: 1.2rem;
+    }
+
+    .cam {
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .btn small {
+      color: #6b7280;
+    }
+
+    .cams {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .cam {
+      text-align: center;
+      padding: 26px 12px;
+    }
+
+    .cam b {
+      font-size: 1.25rem;
+    }
+
+    .lbl {
+      font-size: .8rem;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: #6b7280;
+      margin: 0 0 6px;
+    }
+
+    footer {
+      text-align: center;
+      color: #6b7280;
+      font-size: .85rem;
+    }
+  </style></head><body><div class="wrap">
+<h1>&#129302; Bienvenido <i>inicio</i></h1>
+<div class="note">Aquí encontrarás información relevante para cada proyecto.</div>
+<section class="panel"><p class="step"><span>1</span><b>Selecciona una opción</b></p><div class="grid">
+<a class="btn" style="--c:#457bdc" href="https://www.remotasks.com/en/rita-lite?ritaExperimentsOptIn=true" target="_blank" rel="noopener"><span class="ico">&uarr;</span><span><b>Subir tareas</b><small>Abre RITA Lite para subir tus grabaciones</small></span></a>
+<a class="btn" style="--c:#4a9a6e" href="https://www.remotasks.com/en/rita-tasks" target="_blank" rel="noopener"><span class="ico">&#10003;</span><span><b>Revisar mis tareas</b><small>Consulta el estado de tus tareas enviadas</small></span></a>
+<a class="btn" style="--c:#8a4fd8" href="https://www.remotasks.com/es/login" target="_blank" rel="noopener"><span class="ico">$</span><span><b>Dashboard</b><small>Ver mis pagos y otros ajustes</small></span></a>
+</div></section>
+<section class="panel"><p class="step"><span>2</span><b>Ayuda específica</b></p><p class="lbl">Selecciona el modelo de cámara</p><div class="grid cams">
+<a class="btn cam" style="--c:#0a84ff" href="guia-gopro.html"><b>GoPro</b><small>Guía de la app RITA</small></a>
+<a class="btn cam" style="--c:#f5a400" href="insta360.html"><b>Insta360</b><small>Guía general</small></a>
+</div></section>
+<footer>Los enlaces de Remotasks se abren en una pestaña nueva.</footer></div></body></html>
